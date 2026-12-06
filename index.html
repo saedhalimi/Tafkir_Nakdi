@@ -26,7 +26,7 @@
   const total = 20;
   let idx = 1;
   function render() {
-    document.getElementById('slideImg').src = `ar_slides/slide_${String(idx).padStart(2, '0')}.jpg`;
+    document.getElementById('slideImg').src = `slide_${String(idx).padStart(2, '0')}.jpg`;
     document.getElementById('counter').textContent = `${idx} / ${total}`;
   }
   function next() { if (idx < total) { idx++; render(); } }
